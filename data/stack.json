@@ -1,0 +1,49 @@
+[
+  {
+    "label": "Языки",
+    "items": [
+      { "name": "C#", "learning": false },
+      { "name": "SQL", "learning": false },
+      { "name": "JavaScript", "learning": false }
+    ]
+  },
+  {
+    "label": "Backend",
+    "items": [
+      { "name": ".NET", "learning": false },
+      { "name": "ASP.NET Core", "learning": false },
+      { "name": "Entity Framework Core", "learning": false },
+      { "name": "REST API", "learning": false },
+      { "name": "FluentValidation", "learning": false },
+      { "name": "MediatR", "learning": false },
+      { "name": "JWT", "learning": false }
+    ]
+  },
+  {
+    "label": "Данные",
+    "items": [
+      { "name": "PostgreSQL", "learning": false },
+      { "name": "SQLite", "learning": false }
+    ]
+  },
+  {
+    "label": "Тестирование",
+    "items": [
+      { "name": "xUnit", "learning": false }
+    ]
+  },
+  {
+    "label": "Инструменты",
+    "items": [
+      { "name": "Git", "learning": false },
+      { "name": "Docker", "learning": false },
+      { "name": "GitHub Actions", "learning": false }
+    ]
+  },
+  {
+    "label": "Интеграции",
+    "items": [
+      { "name": "Telegram.Bot API", "learning": false }
+    ]
+  }
+]

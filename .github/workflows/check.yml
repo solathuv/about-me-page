@@ -1,0 +1,40 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JS syntax
+        run: |
+          find js scripts -type f \( -name '*.js' -o -name '*.mjs' \) -print0 |
+            while IFS= read -r -d '' f; do
+              echo "Checking $f"
+              node --check "$f"
+            done
+
+      - name: Validate JSON
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+            const dir = "data";
+            const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
+            for (const file of files) {
+              const full = path.join(dir, file);
+              JSON.parse(fs.readFileSync(full, "utf8"));
+              console.log("OK " + full);
+            }
+            console.log("Validated " + files.length + " JSON file(s)");
+          '

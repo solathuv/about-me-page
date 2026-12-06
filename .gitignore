@@ -1,0 +1,14 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+bin/
+obj/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Архивы и временные файлы
+*.zip
+*.log

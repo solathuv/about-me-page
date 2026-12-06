@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="color-scheme" content="dark">
+  <!-- CSP: странице нужен только инлайн-<style> и фавикон с этого же origin; скриптов и внешних ресурсов нет. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>404 - SOLATH-PAGE</title>
+  <!-- Сайт опубликован на GitHub Pages по пути /about-me-page/, поэтому ссылки на ресурсы проекта идут от этой базы, а не от корня домена. -->
+  <link rel="icon" href="/about-me-page/assets/favicon.svg" type="image/svg+xml">
+  <!-- Страница самодостаточна: открывается на любой глубине URL, поэтому без внешних файлов. -->
+  <style>
+    html, body { height: 100%; margin: 0; background: #0a0a0a; color: #fff;
+      font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; }
+    body { display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; }
+    .win { position: relative; border: 3px solid #fff; padding: 40px 32px 28px; width: min(460px, 100%); box-sizing: border-box; }
+    .t { position: absolute; top: -11px; left: 28px; background: #0a0a0a; padding: 0 8px; font-size: 14px; line-height: 1; }
+    .t span, .a { color: #b388f5; }
+    h1 { margin: 0 0 18px; font-size: clamp(32px, 12vw, 56px); line-height: 1; text-shadow: -4px 4px 0 #6b3fd4; }
+    p { margin: 0 0 22px; line-height: 1.5; }
+    p.err { background: #232323; padding: 12px 14px; }
+    a.btn { display: inline-block; background: #fff; color: #000; padding: 6px 12px; text-decoration: none; font-weight: 700; }
+    a.btn:hover { background: #b388f5; }
+  </style>
+</head>
+<body>
+  <div class="win">
+    <span class="t">[ <span>ERROR</span> ]</span>
+    <h1>404</h1>
+    <p class="err"><span class="a">$</span> cd ./страница<br>bash: страница: нет такого файла или каталога</p>
+    <a class="btn" href="/about-me-page/">[ На главную ]</a>
+  </div>
+</body>
+</html>

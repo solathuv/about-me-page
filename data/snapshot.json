@@ -1,0 +1,1941 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-06T13:45:54.455Z",
+  "user": "solathuv",
+  "repos": [
+    {
+      "id": 1067765354,
+      "node_id": "R_kgDOP6TOag",
+      "name": "about-me-page",
+      "full_name": "solathuv/about-me-page",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/about-me-page",
+      "description": "My profile repo and site",
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/about-me-page",
+      "forks_url": "https://api.github.com/repos/solathuv/about-me-page/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/about-me-page/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/about-me-page/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/about-me-page/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/about-me-page/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/about-me-page/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/about-me-page/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/about-me-page/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/about-me-page/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/about-me-page/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/about-me-page/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/about-me-page/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/about-me-page/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/about-me-page/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/about-me-page/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/about-me-page/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/about-me-page/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/about-me-page/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/about-me-page/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/about-me-page/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/about-me-page/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/about-me-page/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/about-me-page/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/about-me-page/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/about-me-page/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/about-me-page/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/about-me-page/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/about-me-page/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/about-me-page/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/about-me-page/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/about-me-page/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/about-me-page/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/about-me-page/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/about-me-page/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/about-me-page/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/about-me-page/deployments",
+      "created_at": "2025-10-01T11:04:12Z",
+      "updated_at": "2026-12-06T13:20:48Z",
+      "pushed_at": "2026-12-06T13:42:16Z",
+      "git_url": "git://github.com/solathuv/about-me-page.git",
+      "ssh_url": "git@github.com:solathuv/about-me-page.git",
+      "clone_url": "https://github.com/solathuv/about-me-page.git",
+      "svn_url": "https://github.com/solathuv/about-me-page",
+      "homepage": "https://solathuv.github.io/SolathUV/",
+      "size": 68,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "JavaScript",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": true,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1219773068,
+      "node_id": "R_kgDOSLRCjA",
+      "name": "todo-api",
+      "full_name": "solathuv/todo-api",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/todo-api",
+      "description": "REST API для работы с заметками и задачами на ASP.NET",
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/todo-api",
+      "forks_url": "https://api.github.com/repos/solathuv/todo-api/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/todo-api/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/todo-api/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/todo-api/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/todo-api/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/todo-api/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/todo-api/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/todo-api/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/todo-api/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/todo-api/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/todo-api/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/todo-api/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/todo-api/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/todo-api/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/todo-api/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/todo-api/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/todo-api/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/todo-api/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/todo-api/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/todo-api/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/todo-api/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/todo-api/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/todo-api/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/todo-api/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/todo-api/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/todo-api/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/todo-api/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/todo-api/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/todo-api/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/todo-api/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/todo-api/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/todo-api/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/todo-api/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/todo-api/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/todo-api/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/todo-api/deployments",
+      "created_at": "2026-04-24T07:49:06Z",
+      "updated_at": "2026-12-04T08:52:23Z",
+      "pushed_at": "2026-12-04T08:47:56Z",
+      "git_url": "git://github.com/solathuv/todo-api.git",
+      "ssh_url": "git@github.com:solathuv/todo-api.git",
+      "clone_url": "https://github.com/solathuv/todo-api.git",
+      "svn_url": "https://github.com/solathuv/todo-api",
+      "homepage": "",
+      "size": 14754,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "C#",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1239706076,
+      "node_id": "R_kgDOSeRp3A",
+      "name": "announcement-bot",
+      "full_name": "solathuv/announcement-bot",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/announcement-bot",
+      "description": "Телеграм бот для рассылки уведомлений по категориям пользователей на ASP.NET ",
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/announcement-bot",
+      "forks_url": "https://api.github.com/repos/solathuv/announcement-bot/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/announcement-bot/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/announcement-bot/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/announcement-bot/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/announcement-bot/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/announcement-bot/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/announcement-bot/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/announcement-bot/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/announcement-bot/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/announcement-bot/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/announcement-bot/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/announcement-bot/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/announcement-bot/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/announcement-bot/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/announcement-bot/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/announcement-bot/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/announcement-bot/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/announcement-bot/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/announcement-bot/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/announcement-bot/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/announcement-bot/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/announcement-bot/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/announcement-bot/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/announcement-bot/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/announcement-bot/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/announcement-bot/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/announcement-bot/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/announcement-bot/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/announcement-bot/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/announcement-bot/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/announcement-bot/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/announcement-bot/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/announcement-bot/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/announcement-bot/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/announcement-bot/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/announcement-bot/deployments",
+      "created_at": "2026-05-15T11:04:25Z",
+      "updated_at": "2026-12-04T08:52:03Z",
+      "pushed_at": "2026-12-02T12:46:22Z",
+      "git_url": "git://github.com/solathuv/announcement-bot.git",
+      "ssh_url": "git@github.com:solathuv/announcement-bot.git",
+      "clone_url": "https://github.com/solathuv/announcement-bot.git",
+      "svn_url": "https://github.com/solathuv/announcement-bot",
+      "homepage": null,
+      "size": 483,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "C#",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1369718260,
+      "node_id": "R_kgDOUaQ99A",
+      "name": "SIC",
+      "full_name": "solathuv/SIC",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/SIC",
+      "description": "Simple image converter",
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/SIC",
+      "forks_url": "https://api.github.com/repos/solathuv/SIC/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/SIC/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/SIC/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/SIC/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/SIC/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/SIC/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/SIC/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/SIC/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/SIC/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/SIC/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/SIC/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/SIC/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/SIC/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/SIC/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/SIC/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/SIC/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/SIC/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/SIC/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/SIC/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/SIC/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/SIC/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/SIC/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/SIC/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/SIC/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/SIC/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/SIC/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/SIC/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/SIC/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/SIC/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/SIC/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/SIC/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/SIC/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/SIC/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/SIC/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/SIC/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/SIC/deployments",
+      "created_at": "2026-09-14T10:16:56Z",
+      "updated_at": "2026-09-17T18:45:47Z",
+      "pushed_at": "2026-10-03T10:16:57Z",
+      "git_url": "git://github.com/solathuv/SIC.git",
+      "ssh_url": "git@github.com:solathuv/SIC.git",
+      "clone_url": "https://github.com/solathuv/SIC.git",
+      "svn_url": "https://github.com/solathuv/SIC",
+      "homepage": null,
+      "size": 78,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "C#",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1240659230,
+      "node_id": "R_kgDOSfL1Hg",
+      "name": "docs-vault",
+      "full_name": "solathuv/docs-vault",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/docs-vault",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/docs-vault",
+      "forks_url": "https://api.github.com/repos/solathuv/docs-vault/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/docs-vault/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/docs-vault/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/docs-vault/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/docs-vault/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/docs-vault/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/docs-vault/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/docs-vault/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/docs-vault/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/docs-vault/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/docs-vault/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/docs-vault/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/docs-vault/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/docs-vault/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/docs-vault/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/docs-vault/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/docs-vault/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/docs-vault/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/docs-vault/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/docs-vault/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/docs-vault/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/docs-vault/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/docs-vault/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/docs-vault/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/docs-vault/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/docs-vault/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/docs-vault/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/docs-vault/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/docs-vault/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/docs-vault/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/docs-vault/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/docs-vault/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/docs-vault/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/docs-vault/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/docs-vault/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/docs-vault/deployments",
+      "created_at": "2026-05-16T12:06:48Z",
+      "updated_at": "2026-09-20T16:25:51Z",
+      "pushed_at": "2026-05-16T12:32:14Z",
+      "git_url": "git://github.com/solathuv/docs-vault.git",
+      "ssh_url": "git@github.com:solathuv/docs-vault.git",
+      "clone_url": "https://github.com/solathuv/docs-vault.git",
+      "svn_url": "https://github.com/solathuv/docs-vault",
+      "homepage": null,
+      "size": 96,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": null,
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1198314520,
+      "node_id": "R_kgDOR2zUGA",
+      "name": "Snake-Game",
+      "full_name": "solathuv/Snake-Game",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/Snake-Game",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/Snake-Game",
+      "forks_url": "https://api.github.com/repos/solathuv/Snake-Game/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/Snake-Game/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/Snake-Game/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/Snake-Game/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/Snake-Game/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/Snake-Game/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/Snake-Game/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/Snake-Game/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/Snake-Game/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/Snake-Game/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/Snake-Game/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/Snake-Game/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/Snake-Game/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/Snake-Game/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/Snake-Game/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/Snake-Game/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/Snake-Game/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/Snake-Game/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/Snake-Game/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/Snake-Game/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/Snake-Game/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/Snake-Game/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/Snake-Game/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/Snake-Game/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/Snake-Game/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/Snake-Game/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/Snake-Game/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/Snake-Game/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/Snake-Game/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/Snake-Game/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/Snake-Game/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/Snake-Game/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/Snake-Game/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/Snake-Game/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/Snake-Game/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/Snake-Game/deployments",
+      "created_at": "2026-04-01T10:01:05Z",
+      "updated_at": "2026-04-24T07:54:08Z",
+      "pushed_at": "2026-04-17T09:12:42Z",
+      "git_url": "git://github.com/solathuv/Snake-Game.git",
+      "ssh_url": "git@github.com:solathuv/Snake-Game.git",
+      "clone_url": "https://github.com/solathuv/Snake-Game.git",
+      "svn_url": "https://github.com/solathuv/Snake-Game",
+      "homepage": null,
+      "size": 1502,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "C#",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 1174279513,
+      "node_id": "R_kgDORf4VWQ",
+      "name": "STEditor",
+      "full_name": "solathuv/STEditor",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/STEditor",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/STEditor",
+      "forks_url": "https://api.github.com/repos/solathuv/STEditor/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/STEditor/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/STEditor/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/STEditor/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/STEditor/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/STEditor/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/STEditor/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/STEditor/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/STEditor/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/STEditor/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/STEditor/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/STEditor/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/STEditor/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/STEditor/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/STEditor/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/STEditor/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/STEditor/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/STEditor/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/STEditor/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/STEditor/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/STEditor/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/STEditor/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/STEditor/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/STEditor/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/STEditor/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/STEditor/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/STEditor/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/STEditor/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/STEditor/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/STEditor/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/STEditor/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/STEditor/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/STEditor/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/STEditor/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/STEditor/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/STEditor/deployments",
+      "created_at": "2026-03-06T09:06:45Z",
+      "updated_at": "2026-09-20T16:32:57Z",
+      "pushed_at": "2026-04-11T09:35:12Z",
+      "git_url": "git://github.com/solathuv/STEditor.git",
+      "ssh_url": "git@github.com:solathuv/STEditor.git",
+      "clone_url": "https://github.com/solathuv/STEditor.git",
+      "svn_url": "https://github.com/solathuv/STEditor",
+      "homepage": null,
+      "size": 69,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": "C#",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": true,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    }
+  ],
+  "searchCommits": [
+    {
+      "html_url": "https://github.com/solathuv/about-me-page/commit/2be06b0e862a3c9a4da01893fd6e63f9bbc9ec46",
+      "commit": {
+        "author": {
+          "date": "2026-12-06T16:42:14.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-06T16:42:14.000+03:00"
+        },
+        "message": "init: personal site"
+      },
+      "repository": {
+        "full_name": "solathuv/about-me-page"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/16ef5290285d67645716e6e2889f7edb49798d2e",
+      "commit": {
+        "author": {
+          "date": "2026-12-04T11:47:56.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-04T11:47:56.000+03:00"
+        },
+        "message": "doc: небольшая переформулировка"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/0a943f3f12beadc36c2bf37548359dcb045fa376",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T17:13:34.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-02T17:13:34.000+03:00"
+        },
+        "message": "doc: изменение нужностей приятностей"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/3e34ae3a79bd7ddac268911705324bde52d404f5",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T16:08:51.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-02T16:08:51.000+03:00"
+        },
+        "message": "Добавить проекты Web UI и мост по ТЗ v0.5"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/cb230fafa880c0f6a73e4a349562469d363975b4",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T15:46:18.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-02T15:46:18.000+03:00"
+        },
+        "message": "feat: безопасное подключение к БД, валидация строк и Docker-развёртывание"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/34a740efd65105fa129a245d74d8de52c7fd35bb",
+      "commit": {
+        "author": {
+          "date": "2026-12-02T13:51:28.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-02T13:51:28.000+03:00"
+        },
+        "message": "chore: первоначальная структура проекта по ТЗ v0.4"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/38b055644ddc2a3e5ff63cabe899fbdf888627fb",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T22:22:04.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-01T22:22:04.000+03:00"
+        },
+        "message": "refactor: мелкое обновление CONTRIBUTING"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/ab7685996acfb0ee2d15afc060814f97513765b4",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T22:12:56.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-01T22:12:56.000+03:00"
+        },
+        "message": "chore: правка лицензии в README"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/7bbc44f66752cf73bb74548b31d68473277a6275",
+      "commit": {
+        "author": {
+          "date": "2026-12-01T22:08:55.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-01T22:08:55.000+03:00"
+        },
+        "message": "chore: изменение структуры проекта и лицензии"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/dea1a4411825a029800550600b989b6cab39ccc8",
+      "commit": {
+        "author": {
+          "date": "2026-11-15T18:23:44.000+03:00"
+        },
+        "committer": {
+          "date": "2026-11-15T18:23:44.000+03:00"
+        },
+        "message": "refactor: приведение readme в порядок"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/ed0c53d40d820a213a7ef809df45aab8383a0a79",
+      "commit": {
+        "author": {
+          "date": "2026-11-14T21:47:11.000+03:00"
+        },
+        "committer": {
+          "date": "2026-11-14T21:47:11.000+03:00"
+        },
+        "message": "feat: документировать пагинацию в OpenAPI и Bruno"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/2e7ae76b5738edb4f6156d85d3e5b14dc3e0ddc7",
+      "commit": {
+        "author": {
+          "date": "2026-11-14T21:28:35.000+03:00"
+        },
+        "committer": {
+          "date": "2026-11-14T21:28:35.000+03:00"
+        },
+        "message": "fix: пагинация, forwarded headers и обработка ошибок БД"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/2fd771ffbc3d6cc0862523a742439be78ff916c2",
+      "commit": {
+        "author": {
+          "date": "2026-11-14T20:55:11.000+03:00"
+        },
+        "committer": {
+          "date": "2026-11-14T20:55:11.000+03:00"
+        },
+        "message": "fix(security): закрыть замечания аудита и добавить интеграционные тесты"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/cd54ecfa6f53fdcbf2479c77126083ba928e8838",
+      "commit": {
+        "author": {
+          "date": "2026-10-29T12:27:21.000+03:00"
+        },
+        "committer": {
+          "date": "2026-10-29T12:27:21.000+03:00"
+        },
+        "message": "feat: DTO-контракты, валидация, Docker-миграции и xUnit-тесты"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/e2f2b5f21b4e740826ad090e212f82d8f2464295",
+      "commit": {
+        "author": {
+          "date": "2026-10-27T13:46:38.000+03:00"
+        },
+        "committer": {
+          "date": "2026-10-27T13:46:38.000+03:00"
+        },
+        "message": "fix(auth): усилить JWT и валидацию конфигурации"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/ac4ccce2e11f6325f4aa96ab16c8ed669cb04949",
+      "commit": {
+        "author": {
+          "date": "2026-10-27T12:39:42.000+03:00"
+        },
+        "committer": {
+          "date": "2026-10-27T12:39:42.000+03:00"
+        },
+        "message": "docs: add security audit"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/02b61b15b25d9a182005be7d7101fcb7b24f9cb4",
+      "commit": {
+        "author": {
+          "date": "2026-10-27T10:48:39.000+03:00"
+        },
+        "committer": {
+          "date": "2026-10-27T10:48:39.000+03:00"
+        },
+        "message": "project: rename BusinessLogic, add Docker, README"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/5df564a5aaf84f55224f563d20dea8932273f01e",
+      "commit": {
+        "author": {
+          "date": "2026-10-23T10:20:52.000+03:00"
+        },
+        "committer": {
+          "date": "2026-10-23T10:20:52.000+03:00"
+        },
+        "message": "bruno: исправление хоста/порта + мелкие правки"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/4a2b52a21056d60d3b8728e7fa8391dfb4ed4f6f",
+      "commit": {
+        "author": {
+          "date": "2026-06-16T15:14:59.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-16T15:14:59.000+03:00"
+        },
+        "message": "docs: удаление ненужных брейкрв в README.md"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/e96a9ed2d9db51b6117b885643d081b4485630c3",
+      "commit": {
+        "author": {
+          "date": "2026-06-16T15:13:24.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-16T15:13:24.000+03:00"
+        },
+        "message": "docs: обновление Readme.md, database.md"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/2d16309ce249a3344020fadbd65a4761e8850d40",
+      "commit": {
+        "author": {
+          "date": "2026-06-15T11:56:02.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-15T11:56:02.000+03:00"
+        },
+        "message": "feat: возможность пропуска изменений имени template"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/29b8bbabde25eac119cbfc5b73edd89cb6244c2e",
+      "commit": {
+        "author": {
+          "date": "2026-06-15T11:26:52.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-15T11:26:52.000+03:00"
+        },
+        "message": "feat: вынос senderInterval в appsettings"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/4e2b81158729e6969f6a77720c55ce6770b11b1c",
+      "commit": {
+        "author": {
+          "date": "2026-06-15T11:06:47.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-15T11:06:47.000+03:00"
+        },
+        "message": "refactor: изменение всех сообщений для пользователей"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/19cb206d4a359cd4d424366fa04e8f66f04eeda7",
+      "commit": {
+        "author": {
+          "date": "2026-06-15T10:30:30.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-15T10:30:30.000+03:00"
+        },
+        "message": "fix: auditLog теперь отображает все изменения (template, category и т.п);"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/e510d49a8704cb0033661219f7919ba7cafca352",
+      "commit": {
+        "author": {
+          "date": "2026-06-12T22:56:38.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-12T22:56:38.000+03:00"
+        },
+        "message": "fix: логи при переподелючении"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/7e638bc9b987693e3013275cb3678b413b6ca4be",
+      "commit": {
+        "author": {
+          "date": "2026-06-10T10:33:29.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-10T10:33:29.000+03:00"
+        },
+        "message": "feat: счетчик retryCount теперь не увиличивается при NetworkError (HttpRequestException)"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/2d880c6849f93e0fd5a66577c6c244799491f046",
+      "commit": {
+        "author": {
+          "date": "2026-06-10T10:11:17.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-10T10:11:17.000+03:00"
+        },
+        "message": "feature: EnsureExistUserCommandValidator и ToggleSubscriptionCommandValidator теперь возвращает bool"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/bd1a8dfd3d946342e048f01f7f5ae4328bedc5f5",
+      "commit": {
+        "author": {
+          "date": "2026-06-09T20:34:42.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-09T20:34:42.000+03:00"
+        },
+        "message": "feat: Добавлена статистика к уведомлениям; добавление параметров отладки в appsettings.json"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/cf41189d757a11674f2570af92e405bba3f1891c",
+      "commit": {
+        "author": {
+          "date": "2026-06-09T16:25:58.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-09T16:25:58.000+03:00"
+        },
+        "message": "refactor: удалены коментарии"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/ee5d63da479814380c99c170c6671bb3b5537be4",
+      "commit": {
+        "author": {
+          "date": "2026-06-09T12:04:32.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-09T12:04:32.000+03:00"
+        },
+        "message": "feat: полная реализация Presentation;"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/1c7d6a3a88e512cf3ce7cd5f2af9a95e6fdff697",
+      "commit": {
+        "author": {
+          "date": "2026-06-08T10:08:28.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-08T10:08:28.000+03:00"
+        },
+        "message": "refactor: переделывание всех команд"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/9989e9f2525c3baf16fdb6c9d54ccbe0f9de3a96",
+      "commit": {
+        "author": {
+          "date": "2026-06-01T11:22:30.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-01T11:22:30.000+03:00"
+        },
+        "message": "Merge pull request #1 from Akairoshi/codex/fix-button-flow-according-to-docs/spec"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/b3fecb8e4adf42c0dd28bf162cd88503d4971f59",
+      "commit": {
+        "author": {
+          "date": "2026-06-01T11:21:33.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-01T11:21:33.000+03:00"
+        },
+        "message": "Fix admin request button flows"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/7d6ba4d99e40e92e740ac5c546a7cbe3145578e3",
+      "commit": {
+        "author": {
+          "date": "2026-06-01T11:11:36.000+03:00"
+        },
+        "committer": {
+          "date": "2026-06-01T11:11:36.000+03:00"
+        },
+        "message": "feat: добавление Callbacks, Commands, FSM, Middleware"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/485aca9e70b4f813e55c76f76b486022acc3c92b",
+      "commit": {
+        "author": {
+          "date": "2026-05-28T12:34:03.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-28T12:34:03.000+03:00"
+        },
+        "message": "fix: регистрация AuditLogBehavior; Details изменен на nullable"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/af28178beb8b5252a59b5acf6b9fd7a8872be5b1",
+      "commit": {
+        "author": {
+          "date": "2026-05-25T12:48:35.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-25T12:48:35.000+03:00"
+        },
+        "message": "feat: Добавлены queries и DTOs; добавлено автоматическое логирование действий; добавлены валидаторы FluentValidation"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/95bdce67a663821d32ca60aafd2a19d6c1202a4f",
+      "commit": {
+        "author": {
+          "date": "2026-05-25T11:56:17.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-25T11:56:17.000+03:00"
+        },
+        "message": "feat: Добавление логики изменения состояния (Commands)"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/f07be22e74fce5eb7207839bf7fb0eab8a94272f",
+      "commit": {
+        "author": {
+          "date": "2026-05-25T11:07:09.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-25T11:07:09.000+03:00"
+        },
+        "message": "feat: обновление интерфейса и реализации подписки"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/10f81dfd62dbc2d6b6e251bc0d9667bb1eeb0b4f",
+      "commit": {
+        "author": {
+          "date": "2026-05-25T11:01:56.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-25T11:01:56.000+03:00"
+        },
+        "message": "feature: добавление в репо получения подписки по пользователю и подписке"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/2415034fa68ff9aeeb8230bab6cd4b28e0d23c2a",
+      "commit": {
+        "author": {
+          "date": "2026-05-21T12:33:06.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-21T12:33:06.000+03:00"
+        },
+        "message": "refactor: исправлено ExistsAsync и ... : IRepository<Category, Guid>"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/5f4b2d493ab68184e045d2f8c95b8916e259539f",
+      "commit": {
+        "author": {
+          "date": "2026-05-21T12:29:56.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-21T12:29:56.000+03:00"
+        },
+        "message": "feat: добавлена реализация интерфейсов репозиториев и Unit of work"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/d3c549cd8b1a88e7959014ca16557078aa1f2336",
+      "commit": {
+        "author": {
+          "date": "2026-05-21T11:23:17.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-21T11:23:17.000+03:00"
+        },
+        "message": "feat: добавлены интерфейсы для репозиториев"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/4bb38f09611cb6f75bdbea1c80d757b90132c194",
+      "commit": {
+        "author": {
+          "date": "2026-05-21T10:24:43.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-21T10:25:40.000+03:00"
+        },
+        "message": "refactor: перемещение Migrations в Persistence"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/31091355a4631e70bcd36fe1813b225b73d52268",
+      "commit": {
+        "author": {
+          "date": "2026-05-18T19:55:15.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-18T19:55:15.000+03:00"
+        },
+        "message": "doc: Добавление баннера"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/fe64bf1729caf15fbf10b7aecb2bd6ad4ab5e1e7",
+      "commit": {
+        "author": {
+          "date": "2026-05-18T19:35:50.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-18T19:35:50.000+03:00"
+        },
+        "message": "chore: добавленны ассеты (иконка бота и баннер гитхаб)"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/73e82a4d1b09755219642aaa2442941b281abd17",
+      "commit": {
+        "author": {
+          "date": "2026-05-18T12:45:29.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-18T12:45:29.000+03:00"
+        },
+        "message": "feat: добавлен слой Persistence, EF Core конфиги and первая миграция"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/969a0fb4b252e5915f110711294ed42910249587",
+      "commit": {
+        "author": {
+          "date": "2026-05-17T19:07:58.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-17T19:07:58.000+03:00"
+        },
+        "message": "feat: добавлены доменные сущности и enum"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/4ff0446b4186aaf5bf4defb16083c142348691b5",
+      "commit": {
+        "author": {
+          "date": "2026-05-17T09:25:00.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-17T09:25:00.000+03:00"
+        },
+        "message": "feat: настройка DI конфигурации и добавление ADR доков"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/e7d12c1100431e68297d363e0c6d49eb67c4970e",
+      "commit": {
+        "author": {
+          "date": "2026-05-16T22:05:10.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-16T22:05:10.000+03:00"
+        },
+        "message": "Merge branch 'main' of https://github.com/Akairoshi/announcement-bot"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/351a97abf9f67764f828af4c6bb3ff01f8ca79b6",
+      "commit": {
+        "author": {
+          "date": "2026-05-16T21:51:54.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-16T21:51:54.000+03:00"
+        },
+        "message": "chore: добавление требуемых зависимостей"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/docs-vault/commit/e06af79aad10352e4b0474a716ad86671785c4d0",
+      "commit": {
+        "author": {
+          "date": "2026-05-16T15:32:14.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-16T15:32:14.000+03:00"
+        },
+        "message": "docs: правка картинки"
+      },
+      "repository": {
+        "full_name": "solathuv/docs-vault"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/docs-vault/commit/b798d22ca0bbb72b8c048eb8d2c2d11d2f4949e5",
+      "commit": {
+        "author": {
+          "date": "2026-05-16T15:28:41.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-16T15:28:41.000+03:00"
+        },
+        "message": "docs: Обновление Readme.md"
+      },
+      "repository": {
+        "full_name": "solathuv/docs-vault"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/docs-vault/commit/7d222f851e72d98a7df9c2037b6387c4d5164e3f",
+      "commit": {
+        "author": {
+          "date": "2026-05-16T15:24:41.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-16T15:24:41.000+03:00"
+        },
+        "message": "docs: добавлена картинка в ресурсы"
+      },
+      "repository": {
+        "full_name": "solathuv/docs-vault"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/docs-vault/commit/66f97c543943bbf904b364c88764664ab2ce6238",
+      "commit": {
+        "author": {
+          "date": "2026-05-16T15:05:36.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-16T15:05:36.000+03:00"
+        },
+        "message": "init"
+      },
+      "repository": {
+        "full_name": "solathuv/docs-vault"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/0257553458d863f50c939493d29133def236641f",
+      "commit": {
+        "author": {
+          "date": "2026-05-15T14:29:16.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-15T14:29:16.000+03:00"
+        },
+        "message": "doc: добавление списка доков"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/announcement-bot/commit/03dd0153574738c92846268515b42d3affddc3c8",
+      "commit": {
+        "author": {
+          "date": "2026-05-15T14:22:58.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-15T14:22:58.000+03:00"
+        },
+        "message": "init"
+      },
+      "repository": {
+        "full_name": "solathuv/announcement-bot"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/f7a5411fb338d2b6104bf3faa10603f20fd22555",
+      "commit": {
+        "author": {
+          "date": "2026-05-08T13:37:50.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-08T13:37:50.000+03:00"
+        },
+        "message": "chore: fix gitignore, remove tracked build artifacts"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/75bc83e6ee3d4b77dc67b6ce3811692e0b4336b5",
+      "commit": {
+        "author": {
+          "date": "2026-05-08T13:22:41.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-08T13:24:17.000+03:00"
+        },
+        "message": "feat: добавлена коллекция bruno со всеми эндпоинтами"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/todo-api/commit/8589882dda3a8b52a5de0552234e8bf7a347c80e",
+      "commit": {
+        "author": {
+          "date": "2026-05-08T09:45:13.000+03:00"
+        },
+        "committer": {
+          "date": "2026-05-08T09:45:13.000+03:00"
+        },
+        "message": "Реструктуризация проекта"
+      },
+      "repository": {
+        "full_name": "solathuv/todo-api"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/Snake-Game/commit/b83efd5fedd5a20b2733574ce28728bf7d259a19",
+      "commit": {
+        "author": {
+          "date": "2026-04-17T11:36:23.000+03:00"
+        },
+        "committer": {
+          "date": "2026-04-17T11:36:23.000+03:00"
+        },
+        "message": "Add README for Snake game with features and instructions"
+      },
+      "repository": {
+        "full_name": "solathuv/Snake-Game"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/Snake-Game/commit/6f1ac36494460b188020717e578a422aa8e4af6f",
+      "commit": {
+        "author": {
+          "date": "2026-04-17T11:21:39.000+03:00"
+        },
+        "committer": {
+          "date": "2026-04-17T11:21:39.000+03:00"
+        },
+        "message": "Merge pull request #1 from Akairoshi/build-main-game"
+      },
+      "repository": {
+        "full_name": "solathuv/Snake-Game"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/Snake-Game/commit/efaa1c3acc0d5ef5c819472e4f7c4c053ca913c7",
+      "commit": {
+        "author": {
+          "date": "2026-04-17T11:15:30.000+03:00"
+        },
+        "committer": {
+          "date": "2026-04-17T11:15:30.000+03:00"
+        },
+        "message": "Completed"
+      },
+      "repository": {
+        "full_name": "solathuv/Snake-Game"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/Snake-Game/commit/1aff0c3dfb7888985f231e03d3b2dbd8cb70c735",
+      "commit": {
+        "author": {
+          "date": "2026-04-03T14:28:16.000+03:00"
+        },
+        "committer": {
+          "date": "2026-04-03T14:28:16.000+03:00"
+        },
+        "message": "MVP"
+      },
+      "repository": {
+        "full_name": "solathuv/Snake-Game"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/Snake-Game/commit/ed958f26fffe5b25a5ba32bc9f05cbde61870625",
+      "commit": {
+        "author": {
+          "date": "2026-04-03T11:28:28.000+03:00"
+        },
+        "committer": {
+          "date": "2026-04-03T11:28:28.000+03:00"
+        },
+        "message": "Чуть допиленная реализация базы"
+      },
+      "repository": {
+        "full_name": "solathuv/Snake-Game"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/Snake-Game/commit/cabcfe4ae4fe0a59e7e21006a7596fcf10c1107c",
+      "commit": {
+        "author": {
+          "date": "2026-04-01T13:02:41.000+03:00"
+        },
+        "committer": {
+          "date": "2026-04-01T13:02:41.000+03:00"
+        },
+        "message": "Init"
+      },
+      "repository": {
+        "full_name": "solathuv/Snake-Game"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/STEditor/commit/1a7de355ee8e08c9f29f1e48c8314ad175e6e224",
+      "commit": {
+        "author": {
+          "date": "2026-03-31T14:07:19.000+03:00"
+        },
+        "committer": {
+          "date": "2026-03-31T14:07:19.000+03:00"
+        },
+        "message": "Update License"
+      },
+      "repository": {
+        "full_name": "solathuv/STEditor"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/STEditor/commit/7f6456f4147e1984658199712f2566d307b76f27",
+      "commit": {
+        "author": {
+          "date": "2026-03-31T14:06:11.000+03:00"
+        },
+        "committer": {
+          "date": "2026-03-31T14:06:11.000+03:00"
+        },
+        "message": "Update Readme"
+      },
+      "repository": {
+        "full_name": "solathuv/STEditor"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/STEditor/commit/9ee279dd4c0605d8551dbc847957fdf64b660ff6",
+      "commit": {
+        "author": {
+          "date": "2026-03-31T13:27:48.000+03:00"
+        },
+        "committer": {
+          "date": "2026-03-31T13:27:48.000+03:00"
+        },
+        "message": "Добавлен новый функционал; Выпилено не нужное или плохо работающее;"
+      },
+      "repository": {
+        "full_name": "solathuv/STEditor"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/STEditor/commit/5cb0a62c279a16c96822f8e8b6b1f1f218554df7",
+      "commit": {
+        "author": {
+          "date": "2026-03-06T15:21:43.000+03:00"
+        },
+        "committer": {
+          "date": "2026-03-06T15:21:43.000+03:00"
+        },
+        "message": "Initial commit"
+      },
+      "repository": {
+        "full_name": "solathuv/STEditor"
+      }
+    }
+  ],
+  "externalRepos": [
+    {
+      "id": 1478857027,
+      "node_id": "R_kgDOWCWRQw",
+      "name": "anya-assistant",
+      "full_name": "anya27007/anya-assistant",
+      "private": false,
+      "owner": {
+        "login": "anya27007",
+        "id": 246533972,
+        "node_id": "U_kgDODrHPVA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/246533972?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/anya27007",
+        "html_url": "https://github.com/anya27007",
+        "followers_url": "https://api.github.com/users/anya27007/followers",
+        "following_url": "https://api.github.com/users/anya27007/following{/other_user}",
+        "gists_url": "https://api.github.com/users/anya27007/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/anya27007/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/anya27007/subscriptions",
+        "organizations_url": "https://api.github.com/users/anya27007/orgs",
+        "repos_url": "https://api.github.com/users/anya27007/repos",
+        "events_url": "https://api.github.com/users/anya27007/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/anya27007/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/anya27007/anya-assistant",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/anya27007/anya-assistant",
+      "forks_url": "https://api.github.com/repos/anya27007/anya-assistant/forks",
+      "keys_url": "https://api.github.com/repos/anya27007/anya-assistant/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/anya27007/anya-assistant/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/anya27007/anya-assistant/teams",
+      "hooks_url": "https://api.github.com/repos/anya27007/anya-assistant/hooks",
+      "issue_events_url": "https://api.github.com/repos/anya27007/anya-assistant/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/anya27007/anya-assistant/events",
+      "assignees_url": "https://api.github.com/repos/anya27007/anya-assistant/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/anya27007/anya-assistant/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/anya27007/anya-assistant/tags",
+      "blobs_url": "https://api.github.com/repos/anya27007/anya-assistant/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/anya27007/anya-assistant/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/anya27007/anya-assistant/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/anya27007/anya-assistant/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/anya27007/anya-assistant/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/anya27007/anya-assistant/languages",
+      "stargazers_url": "https://api.github.com/repos/anya27007/anya-assistant/stargazers",
+      "contributors_url": "https://api.github.com/repos/anya27007/anya-assistant/contributors",
+      "subscribers_url": "https://api.github.com/repos/anya27007/anya-assistant/subscribers",
+      "subscription_url": "https://api.github.com/repos/anya27007/anya-assistant/subscription",
+      "commits_url": "https://api.github.com/repos/anya27007/anya-assistant/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/anya27007/anya-assistant/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/anya27007/anya-assistant/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/anya27007/anya-assistant/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/anya27007/anya-assistant/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/anya27007/anya-assistant/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/anya27007/anya-assistant/merges",
+      "archive_url": "https://api.github.com/repos/anya27007/anya-assistant/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/anya27007/anya-assistant/downloads",
+      "issues_url": "https://api.github.com/repos/anya27007/anya-assistant/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/anya27007/anya-assistant/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/anya27007/anya-assistant/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/anya27007/anya-assistant/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/anya27007/anya-assistant/labels{/name}",
+      "releases_url": "https://api.github.com/repos/anya27007/anya-assistant/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/anya27007/anya-assistant/deployments",
+      "created_at": "2026-12-01T05:38:32Z",
+      "updated_at": "2026-12-01T19:13:28Z",
+      "pushed_at": "2026-12-03T22:44:35Z",
+      "git_url": "git://github.com/anya27007/anya-assistant.git",
+      "ssh_url": "git@github.com:anya27007/anya-assistant.git",
+      "clone_url": "https://github.com/anya27007/anya-assistant.git",
+      "svn_url": "https://github.com/anya27007/anya-assistant",
+      "homepage": null,
+      "size": 196,
+      "stargazers_count": 1,
+      "watchers_count": 1,
+      "language": "C#",
+      "has_issues": true,
+      "has_projects": true,
+      "has_downloads": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": true,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 1,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      },
+      "temp_clone_token": "",
+      "network_count": 0,
+      "subscribers_count": 0
+    }
+  ]
+}

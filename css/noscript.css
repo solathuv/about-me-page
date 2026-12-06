@@ -1,0 +1,3 @@
+/* Подключается только при отключённом JavaScript. */
+.boot { display: none; }
+.load-error a { color: var(--accent); }

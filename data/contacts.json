@@ -1,0 +1,6 @@
+[
+  { "icon": "assets/icons/github.png",   "name": "GitHub",   "text": "https://github.com/solathuv",      "url": "https://github.com/solathuv" },
+  { "icon": "assets/icons/discord.png",  "name": "Discord",  "text": "https://discord.com/users/752555867467153410",      "url": "https://discord.com/users/752555867467153410" },
+  { "icon": "assets/icons/telegram.png", "name": "Telegram", "text": "@uvsolath",                "url": "https://t.me/uvsolath" },
+  { "icon": "assets/icons/gmail.png",    "name": "Gmail",    "text": "solath.uv@gmail.com",      "url": "mailto:solath.uv@gmail.com" }
+]

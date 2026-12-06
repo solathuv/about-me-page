@@ -1,0 +1,26 @@
+{
+  "title": "SOLATH-PAGE",
+  "logo": "SOLATH",
+  "subtitle": "backend C#/.NET разработчик",
+
+  "githubUser": "solathuv",
+
+  "activity": {
+    "commitsLimit": 30
+  },
+
+  "projects": {
+    "pinned": ["announcement-bot", "todo-api", "anya-assistant", "sic", "steditor"],
+    "only": [],
+    "limit": 0,
+    "includeForks": false
+  },
+
+  "contactsFile": "data/contacts.json",
+  "stackFile": "data/stack.json",
+
+  "ascii": {
+    "title": null,
+    "about": null
+  }
+}

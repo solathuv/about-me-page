@@ -1,0 +1,39 @@
+name: snapshot
+
+# Regenerates data/snapshot.json so the static GitHub Pages site reads cached
+# GitHub data instead of calling the REST API from the browser (avoids rate limits).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    paths:
+      - data/config.json
+      - scripts/build-snapshot.mjs
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build snapshot
+        run: node scripts/build-snapshot.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json
+          git diff --cached --quiet || (git commit -m "chore: update GitHub data snapshot" && git push)

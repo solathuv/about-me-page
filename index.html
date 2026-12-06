@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOLATH-PAGE</title>
+  <meta name="description" content="Личная страница Волкова Станислава (Solath): backend C#/.NET разработчик. Проекты, активность на GitHub, контакты.">
+  <meta name="author" content="Волков Станислав (Solath)">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev https://raw.githubusercontent.com; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SOLATH-PAGE">
+  <meta property="og:description" content="backend C#/.NET разработчик. Проекты, активность на GitHub, контакты.">
+  <meta property="og:url" content="https://solathuv.github.io/about-me-page/">
+  <meta property="og:image" content="https://solathuv.github.io/about-me-page/assets/apple-touch-icon.png">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="canonical" href="https://solathuv.github.io/about-me-page/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+</head>
+<body>
+
+<a class="skip-link" href="#scroller">Перейти к содержимому</a>
+
+<!-- BOOT: стартовая заставка в стиле AMI BIOS. Логика в js/boot.js -->
+<div class="boot" id="boot" aria-hidden="true">
+  <pre class="boot-screen" id="boot-screen"></pre>
+  <div class="boot-id" id="boot-id"></div>
+  <div class="boot-win" id="boot-win" hidden>
+    <span class="box-title">[ <span class="accent">BOOT</span> ]</span>
+    <p class="boot-state">LOAD SUCCESS</p>
+    <div class="boot-bar"><i id="boot-fill"></i></div>
+    <p class="boot-pct" id="boot-pct">0%</p>
+    <p class="boot-msg" id="boot-msg">&nbsp;</p>
+  </div>
+</div>
+
+<div class="frame">
+  <span class="frame-label frame-label-top">| <span class="accent" id="site-title">SOLATH-PAGE</span> |</span>
+
+  <nav class="nav" id="nav" aria-label="Разделы страницы">
+    <a href="#title" data-target="title" class="active">Title</a><span class="sep">|</span>
+    <a href="#about" data-target="about">About</a><span class="sep">|</span>
+    <a href="#activity" data-target="activity">Activity</a><span class="sep">|</span>
+    <a href="#projects" data-target="projects">Projects</a><span class="sep">|</span>
+    <a href="#contacts" data-target="contacts">Contacts</a>
+  </nav>
+
+  <main class="scroller" id="scroller" tabindex="-1">
+
+    <!-- TITLE -->
+    <section id="title" class="section section-title">
+      <div class="hero">
+        <!-- Встроенная ASCII-анимация. Можно переопределить через data/config.json -> ascii.title -->
+        <pre class="ascii-slot ascii-hero" data-slot="title" data-canvas="title"></pre>
+        <h1 class="logo" id="logo">SOLATH</h1>
+        <div class="badge" id="badge">backend C#/.NET разработчик</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="prompt"><span class="accent">$</span> whoami</p>
+            <h2 class="name">Solath (Волков Станислав)<br>backend C#/.NET разработчик</h2>
+            <p class="about-body">Пишу backend на C# и ASP.NET Core.
+              Делаю API, работу с PostgreSQL, авторизацию через JWT,
+              тесты на xUnit и запуск через Docker.
+              Оформляю проекты с CI и подробным README.</p>
+
+            <div class="stack">
+              <p class="prompt"><span class="accent">$</span> cat stack.txt</p>
+              <!-- Стек. Данные: data/stack.json. Сплошная рамка: использую. Пунктир (learning): изучаю. -->
+              <div id="stack-rows"></div>
+            </div>
+          </div>
+          <!-- Встроенная ASCII-анимация. Можно переопределить через data/config.json -> ascii.about -->
+          <pre class="ascii-slot ascii-about" data-slot="about" data-canvas="about"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITY -->
+    <section id="activity" class="section section-activity">
+      <h2 class="sr-only">Активность</h2>
+      <div class="container">
+        <p class="prompt"><span class="accent">$</span> vmstat</p>
+        <div class="box">
+          <span class="box-title">[ <span class="accent">Activity</span> ]</span>
+          <div class="activity-grid">
+            <div class="commits">
+              <p class="prompt"><span class="accent">$</span> cat last-commits.txt</p>
+              <div id="commits-list" class="commits-list"></div>
+            </div>
+            <div class="activity-graph-col">
+              <p class="prompt activity-graph-title"><span class="accent">$</span> cat gitHub-activity.md</p>
+              <div class="activity-graph">
+                <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SolathUV&amp;theme=github&amp;bg_color=0a0a0a&amp;border_color=0a0a0a&amp;title_color=b388f5&amp;color=ffffff&amp;line=b388f5&amp;point=ffffff&amp;area_color=6b3fd4&amp;area=true&amp;days=30&amp;height=380&amp;hide_title=true" alt="SolathUV's GitHub activity graph" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-projects">
+      <h2 class="sr-only">Проекты</h2>
+      <div class="container">
+        <div class="pinned" id="pinned" hidden>
+          <p class="prompt"><span class="accent">$</span> ls projects/pinned/</p>
+          <div class="box">
+            <span class="box-title">[ <span class="accent">Pinned</span> ]</span>
+            <div id="pinned-list" class="projects-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="section section-contacts">
+      <h2 class="sr-only">Контакты</h2>
+      <div class="container">
+        <p class="prompt"><span class="accent">$</span> cat contacts.txt</p>
+        <div class="contacts-grid">
+          <div class="box box-contacts">
+            <span class="box-title">[ <span class="accent">Contacts</span> ]</span>
+            <div id="contacts-list" class="contacts-list"></div>
+            <noscript><p class="load-error">Для списка контактов нужен JavaScript. Почта: <a href="mailto:solath.uv@gmail.com">solath.uv@gmail.com</a>, Telegram: <a href="https://t.me/uvsolath">@uvsolath</a></p></noscript>
+          </div>
+          <div class="extra">
+            <h3 class="extra-title">ДОПОЛНИТЕЛЬНО О СЕБЕ</h3>
+            <p>Если до сюда долистал кто-то долистал -<br>
+              Я готов помочь с разными проектами, какой бы сложности они не были. Главное чтобы они были интересные.</p>
+          </div>
+        </div>
+        <footer class="footer">Личная страница Волкова Станислава &lt;Solath&gt;.<br>2026 г.</footer>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="scroll-hint" aria-hidden="true">v</div>
+
+  <div class="frame-label frame-label-bottom">
+    <span>[ <span class="accent" id="clock-date">--/--/----</span> ]</span>
+    <span class="dash"></span>
+    <span>[ <span class="accent" id="clock-time">--:--:--</span> ]</span>
+  </div>
+</div>
+
+<script src="js/boot.js"></script>
+<script src="js/ascii-title.js"></script>
+<script src="js/ascii-about.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
