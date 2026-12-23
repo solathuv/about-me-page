@@ -1,8 +1,118 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:43:29.447Z",
+  "generatedAt": "2026-12-23T13:31:30.970Z",
   "user": "solathuv",
   "repos": [
+    {
+      "id": 1508668904,
+      "node_id": "R_kgDOWex16A",
+      "name": "trigloom-automations",
+      "full_name": "solathuv/trigloom-automations",
+      "private": false,
+      "owner": {
+        "login": "solathuv",
+        "id": 190027425,
+        "node_id": "U_kgDOC1OWoQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/solathuv",
+        "html_url": "https://github.com/solathuv",
+        "followers_url": "https://api.github.com/users/solathuv/followers",
+        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
+        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
+        "organizations_url": "https://api.github.com/users/solathuv/orgs",
+        "repos_url": "https://api.github.com/users/solathuv/repos",
+        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/solathuv/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/solathuv/trigloom-automations",
+      "description": "Визуальный автоматизатор задач для Windows и Linux на . ",
+      "fork": false,
+      "url": "https://api.github.com/repos/solathuv/trigloom-automations",
+      "forks_url": "https://api.github.com/repos/solathuv/trigloom-automations/forks",
+      "keys_url": "https://api.github.com/repos/solathuv/trigloom-automations/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/solathuv/trigloom-automations/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/solathuv/trigloom-automations/teams",
+      "hooks_url": "https://api.github.com/repos/solathuv/trigloom-automations/hooks",
+      "issue_events_url": "https://api.github.com/repos/solathuv/trigloom-automations/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/solathuv/trigloom-automations/events",
+      "assignees_url": "https://api.github.com/repos/solathuv/trigloom-automations/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/solathuv/trigloom-automations/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/solathuv/trigloom-automations/tags",
+      "blobs_url": "https://api.github.com/repos/solathuv/trigloom-automations/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/solathuv/trigloom-automations/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/solathuv/trigloom-automations/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/solathuv/trigloom-automations/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/solathuv/trigloom-automations/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/solathuv/trigloom-automations/languages",
+      "stargazers_url": "https://api.github.com/repos/solathuv/trigloom-automations/stargazers",
+      "contributors_url": "https://api.github.com/repos/solathuv/trigloom-automations/contributors",
+      "subscribers_url": "https://api.github.com/repos/solathuv/trigloom-automations/subscribers",
+      "subscription_url": "https://api.github.com/repos/solathuv/trigloom-automations/subscription",
+      "commits_url": "https://api.github.com/repos/solathuv/trigloom-automations/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/solathuv/trigloom-automations/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/solathuv/trigloom-automations/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/solathuv/trigloom-automations/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/solathuv/trigloom-automations/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/solathuv/trigloom-automations/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/solathuv/trigloom-automations/merges",
+      "archive_url": "https://api.github.com/repos/solathuv/trigloom-automations/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/solathuv/trigloom-automations/downloads",
+      "issues_url": "https://api.github.com/repos/solathuv/trigloom-automations/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/solathuv/trigloom-automations/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/solathuv/trigloom-automations/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/solathuv/trigloom-automations/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/solathuv/trigloom-automations/labels{/name}",
+      "releases_url": "https://api.github.com/repos/solathuv/trigloom-automations/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/solathuv/trigloom-automations/deployments",
+      "created_at": "2026-12-23T13:03:23Z",
+      "updated_at": "2026-12-23T13:03:38Z",
+      "pushed_at": "2026-12-23T13:04:32Z",
+      "git_url": "git://github.com/solathuv/trigloom-automations.git",
+      "ssh_url": "git@github.com:solathuv/trigloom-automations.git",
+      "clone_url": "https://github.com/solathuv/trigloom-automations.git",
+      "svn_url": "https://github.com/solathuv/trigloom-automations",
+      "homepage": null,
+      "size": 0,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": null,
+      "has_issues": false,
+      "has_projects": false,
+      "has_downloads": false,
+      "has_wiki": false,
+      "has_pages": false,
+      "has_discussions": false,
+      "forks_count": 0,
+      "mirror_url": null,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "allow_forking": true,
+      "is_template": false,
+      "web_commit_signoff_required": false,
+      "has_pull_requests": false,
+      "pull_request_creation_policy": "all",
+      "topics": [],
+      "visibility": "public",
+      "forks": 0,
+      "open_issues": 0,
+      "watchers": 0,
+      "default_branch": "main",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": false,
+        "triage": false,
+        "pull": false
+      }
+    },
     {
       "id": 1067765354,
       "node_id": "R_kgDOP6TOag",
@@ -72,7 +182,7 @@
       "deployments_url": "https://api.github.com/repos/solathuv/about-me-page/deployments",
       "created_at": "2025-10-01T11:04:12Z",
       "updated_at": "2026-12-06T13:47:18Z",
-      "pushed_at": "2026-12-22T22:54:42Z",
+      "pushed_at": "2026-12-23T05:43:30Z",
       "git_url": "git://github.com/solathuv/about-me-page.git",
       "ssh_url": "git@github.com:solathuv/about-me-page.git",
       "clone_url": "https://github.com/solathuv/about-me-page.git",
@@ -444,116 +554,6 @@
       }
     },
     {
-      "id": 1240659230,
-      "node_id": "R_kgDOSfL1Hg",
-      "name": "docs-vault",
-      "full_name": "solathuv/docs-vault",
-      "private": false,
-      "owner": {
-        "login": "solathuv",
-        "id": 190027425,
-        "node_id": "U_kgDOC1OWoQ",
-        "avatar_url": "https://avatars.githubusercontent.com/u/190027425?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/solathuv",
-        "html_url": "https://github.com/solathuv",
-        "followers_url": "https://api.github.com/users/solathuv/followers",
-        "following_url": "https://api.github.com/users/solathuv/following{/other_user}",
-        "gists_url": "https://api.github.com/users/solathuv/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/solathuv/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/solathuv/subscriptions",
-        "organizations_url": "https://api.github.com/users/solathuv/orgs",
-        "repos_url": "https://api.github.com/users/solathuv/repos",
-        "events_url": "https://api.github.com/users/solathuv/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/solathuv/received_events",
-        "type": "User",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "html_url": "https://github.com/solathuv/docs-vault",
-      "description": null,
-      "fork": false,
-      "url": "https://api.github.com/repos/solathuv/docs-vault",
-      "forks_url": "https://api.github.com/repos/solathuv/docs-vault/forks",
-      "keys_url": "https://api.github.com/repos/solathuv/docs-vault/keys{/key_id}",
-      "collaborators_url": "https://api.github.com/repos/solathuv/docs-vault/collaborators{/collaborator}",
-      "teams_url": "https://api.github.com/repos/solathuv/docs-vault/teams",
-      "hooks_url": "https://api.github.com/repos/solathuv/docs-vault/hooks",
-      "issue_events_url": "https://api.github.com/repos/solathuv/docs-vault/issues/events{/number}",
-      "events_url": "https://api.github.com/repos/solathuv/docs-vault/events",
-      "assignees_url": "https://api.github.com/repos/solathuv/docs-vault/assignees{/user}",
-      "branches_url": "https://api.github.com/repos/solathuv/docs-vault/branches{/branch}",
-      "tags_url": "https://api.github.com/repos/solathuv/docs-vault/tags",
-      "blobs_url": "https://api.github.com/repos/solathuv/docs-vault/git/blobs{/sha}",
-      "git_tags_url": "https://api.github.com/repos/solathuv/docs-vault/git/tags{/sha}",
-      "git_refs_url": "https://api.github.com/repos/solathuv/docs-vault/git/refs{/sha}",
-      "trees_url": "https://api.github.com/repos/solathuv/docs-vault/git/trees{/sha}",
-      "statuses_url": "https://api.github.com/repos/solathuv/docs-vault/statuses/{sha}",
-      "languages_url": "https://api.github.com/repos/solathuv/docs-vault/languages",
-      "stargazers_url": "https://api.github.com/repos/solathuv/docs-vault/stargazers",
-      "contributors_url": "https://api.github.com/repos/solathuv/docs-vault/contributors",
-      "subscribers_url": "https://api.github.com/repos/solathuv/docs-vault/subscribers",
-      "subscription_url": "https://api.github.com/repos/solathuv/docs-vault/subscription",
-      "commits_url": "https://api.github.com/repos/solathuv/docs-vault/commits{/sha}",
-      "git_commits_url": "https://api.github.com/repos/solathuv/docs-vault/git/commits{/sha}",
-      "comments_url": "https://api.github.com/repos/solathuv/docs-vault/comments{/number}",
-      "issue_comment_url": "https://api.github.com/repos/solathuv/docs-vault/issues/comments{/number}",
-      "contents_url": "https://api.github.com/repos/solathuv/docs-vault/contents/{+path}",
-      "compare_url": "https://api.github.com/repos/solathuv/docs-vault/compare/{base}...{head}",
-      "merges_url": "https://api.github.com/repos/solathuv/docs-vault/merges",
-      "archive_url": "https://api.github.com/repos/solathuv/docs-vault/{archive_format}{/ref}",
-      "downloads_url": "https://api.github.com/repos/solathuv/docs-vault/downloads",
-      "issues_url": "https://api.github.com/repos/solathuv/docs-vault/issues{/number}",
-      "pulls_url": "https://api.github.com/repos/solathuv/docs-vault/pulls{/number}",
-      "milestones_url": "https://api.github.com/repos/solathuv/docs-vault/milestones{/number}",
-      "notifications_url": "https://api.github.com/repos/solathuv/docs-vault/notifications{?since,all,participating}",
-      "labels_url": "https://api.github.com/repos/solathuv/docs-vault/labels{/name}",
-      "releases_url": "https://api.github.com/repos/solathuv/docs-vault/releases{/id}",
-      "deployments_url": "https://api.github.com/repos/solathuv/docs-vault/deployments",
-      "created_at": "2026-05-16T12:06:48Z",
-      "updated_at": "2026-09-20T16:25:51Z",
-      "pushed_at": "2026-05-16T12:32:14Z",
-      "git_url": "git://github.com/solathuv/docs-vault.git",
-      "ssh_url": "git@github.com:solathuv/docs-vault.git",
-      "clone_url": "https://github.com/solathuv/docs-vault.git",
-      "svn_url": "https://github.com/solathuv/docs-vault",
-      "homepage": null,
-      "size": 96,
-      "stargazers_count": 0,
-      "watchers_count": 0,
-      "language": null,
-      "has_issues": true,
-      "has_projects": true,
-      "has_downloads": false,
-      "has_wiki": true,
-      "has_pages": false,
-      "has_discussions": false,
-      "forks_count": 0,
-      "mirror_url": null,
-      "archived": false,
-      "disabled": false,
-      "open_issues_count": 0,
-      "license": null,
-      "allow_forking": true,
-      "is_template": false,
-      "web_commit_signoff_required": false,
-      "has_pull_requests": true,
-      "pull_request_creation_policy": "all",
-      "topics": [],
-      "visibility": "public",
-      "forks": 0,
-      "open_issues": 0,
-      "watchers": 0,
-      "default_branch": "main",
-      "permissions": {
-        "admin": false,
-        "maintain": false,
-        "push": false,
-        "triage": false,
-        "pull": false
-      }
-    },
-    {
       "id": 1198314520,
       "node_id": "R_kgDOR2zUGA",
       "name": "Snake-Game",
@@ -697,7 +697,7 @@
         "site_admin": false
       },
       "html_url": "https://github.com/solathuv/STEditor",
-      "description": null,
+      "description": "S-Simple (простой) T-Text (текстовый) Editor (редактор). Простой текстовый редактор на WPF (эксперимент) для работы с txt, md (подстветка синтаксиса для cs, json, md)",
       "fork": false,
       "url": "https://api.github.com/repos/solathuv/STEditor",
       "forks_url": "https://api.github.com/repos/solathuv/STEditor/forks",
@@ -737,13 +737,13 @@
       "releases_url": "https://api.github.com/repos/solathuv/STEditor/releases{/id}",
       "deployments_url": "https://api.github.com/repos/solathuv/STEditor/deployments",
       "created_at": "2026-03-06T09:06:45Z",
-      "updated_at": "2026-09-20T16:32:57Z",
+      "updated_at": "2026-12-23T12:52:12Z",
       "pushed_at": "2026-04-11T09:35:12Z",
       "git_url": "git://github.com/solathuv/STEditor.git",
       "ssh_url": "git@github.com:solathuv/STEditor.git",
       "clone_url": "https://github.com/solathuv/STEditor.git",
       "svn_url": "https://github.com/solathuv/STEditor",
-      "homepage": null,
+      "homepage": "",
       "size": 69,
       "stargazers_count": 0,
       "watchers_count": 0,
@@ -787,6 +787,576 @@
     }
   ],
   "searchCommits": [
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/b5663a873170dbde8f163b731aa0c4010cdd9696",
+      "commit": {
+        "author": {
+          "date": "2026-12-23T15:58:49.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-23T15:58:49.000+03:00"
+        },
+        "message": "Merge pull request #1 from anya27007/integration/anya-unified"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/solathuv/trigloom-automations/commit/3c350063184ad78cbd86bac5b156fbbbe494e548",
+      "commit": {
+        "author": {
+          "date": "2026-12-23T15:44:06.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-23T15:44:06.000+03:00"
+        },
+        "message": "chore: rename project to Trigloom Automations and add spec"
+      },
+      "repository": {
+        "full_name": "solathuv/trigloom-automations"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/ca1c41057684f87d63ae77f916c91118de7b91b8",
+      "commit": {
+        "author": {
+          "date": "2026-12-23T11:41:46.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-23T11:41:46.000+03:00"
+        },
+        "message": "build(studio): убрать старый скрипт сборки и обновить документацию Desktop и WebUI"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/4032c41afa77a73031740ca57f0340a51c583dc0",
+      "commit": {
+        "author": {
+          "date": "2026-12-23T11:41:45.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-23T11:41:45.000+03:00"
+        },
+        "message": "feat(chat): передавать профиль и подключить вызовы инструментов в OpenRouter и Ollama"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/4f6d43d3dd35787152505b5572f701b6148d37c5",
+      "commit": {
+        "author": {
+          "date": "2026-12-23T11:41:44.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-23T11:41:44.000+03:00"
+        },
+        "message": "feat(voice): подключить потоковое распознавание, визуализатор и озвучку через sherpa-onnx"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/6414f9a7ae208ad752453a397ad474a338224d13",
+      "commit": {
+        "author": {
+          "date": "2026-12-21T10:08:18.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-21T10:08:18.000+03:00"
+        },
+        "message": "экстренныйц коммит"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/d0a332165a702c6c5195298b3e3c36057dfa7d32",
+      "commit": {
+        "author": {
+          "date": "2026-12-20T13:32:06.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-20T13:32:06.000+03:00"
+        },
+        "message": "Исправить CA1830 в TerminalMarkdown: использовать Append(char, count)"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/4e2eaa63b78bb590bd4f5bee42b3444f6f15d61c",
+      "commit": {
+        "author": {
+          "date": "2026-12-20T13:27:34.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-20T13:27:34.000+03:00"
+        },
+        "message": "Исправить REUSE: переименовать лицензию Manrope в OFL-1.1 и добавить аннотацию шрифтов"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/f75b8391df86f2afb61ee5bb4bafe88b996d1d2a",
+      "commit": {
+        "author": {
+          "date": "2026-12-20T13:23:51.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-20T13:23:51.000+03:00"
+        },
+        "message": "Обновить WebUI: новый интерфейс с боковой панелью, чатом, голосом, историей и настройками"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/b32a5eba48f585f72675bbe5848679c6844b8b57",
+      "commit": {
+        "author": {
+          "date": "2026-12-20T10:57:08.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-20T10:57:08.000+03:00"
+        },
+        "message": "Unify bundled and external plugins on API v1, add provider support, docs and project graph"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/29ee5309cbcda1949493c9776f2c1dd076e315fc",
+      "commit": {
+        "author": {
+          "date": "2026-12-20T10:46:35.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-20T10:46:35.000+03:00"
+        },
+        "message": "Fix stale cloud clients, validate models before key writes and preserve URL case"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/647f77bbf1002b6a3cf5042d8617a8dd685ed7b3",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:56:42.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:56:42.000+03:00"
+        },
+        "message": "Добавить рендер Markdown-таблиц в WebUI и CLI"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/c81d26fbdccbea5cff763aca26ab6ac315deac23",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:53:25.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:53:25.000+03:00"
+        },
+        "message": "Добавить поддержку Markdown в CLI (TUI, StudioConsole, ask) и WebUI"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/b6d0312b98677095c9d3514d6b21be0d555cb588",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:48:18.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:48:18.000+03:00"
+        },
+        "message": "Добавить все slash-команды ChatSession в /help и автодополнение CLI-чата"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/caf8d41600ddab30433ac4276426365adbfbdb30",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:45:11.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:45:11.000+03:00"
+        },
+        "message": "Исправить web.search через Bing RSS при DNS-подмене на 198.18.0.0/15"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/80f83614bff2eaeea47a8fd97987b941389d7171",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:41:03.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:41:03.000+03:00"
+        },
+        "message": "Вынести логику /config в ChatSettingsService и сделать CLI-команду тонкой"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/f94516a47fd2f97654b7e9398a7a640106433648",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:37:05.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:37:05.000+03:00"
+        },
+        "message": "Добавить установку ключа API через /config set-key и /cloud set-key в CLI-чате"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/c6f5790ba8485c0a3e39ecff381fefcdea4729cc",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:27:43.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:27:43.000+03:00"
+        },
+        "message": "Добавить настройку Cloud API через /config в CLI-чате и исправить сохранение ключей"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/24d41af4d56fb6fcaf314a9189dc18c7f44603a0",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T22:05:56.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T22:05:56.000+03:00"
+        },
+        "message": "Добавить переключение режимов CommandOnly, Local и Cloud в WebUI и ChatSession"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/79d08dd423af4beef8eb604147c6e86d9a1293f5",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T21:53:08.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T21:53:08.000+03:00"
+        },
+        "message": "Сделать выбор провайдера веб-поиска через search.json, CLI, чат и Desktop"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/2ec3601bc665417089921b6307284deab008759b",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T21:40:16.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T21:40:16.000+03:00"
+        },
+        "message": "Реализовать платформенные Files, Process, Terminal и Git-инструменты Code для Windows и Linux"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/3263311d516e7f1322f9be52cafd5b9657587699",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T21:28:58.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T21:28:58.000+03:00"
+        },
+        "message": "Убрать предупреждение nullable при удалении pending-подтверждения"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/079548a469abe781fe98667afda039bca5bba25a",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T21:18:20.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T21:18:20.000+03:00"
+        },
+        "message": "Разбить UiBridge на Messages, Validation и Handlers"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/ebe2153c4f41b27fd4f751f44cf2b5a7f4e3cc47",
+      "commit": {
+        "author": {
+          "date": "2026-12-14T21:13:24.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-14T21:13:24.000+03:00"
+        },
+        "message": "Исправить замечания ревью, унифицировать ChatSession, добавить облачный API и материалы WebUI"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/ab022794177287fd7687ab7bb7e2543cf19f110f",
+      "commit": {
+        "author": {
+          "date": "2026-12-13T21:07:34.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-13T21:07:34.000+03:00"
+        },
+        "message": "Реализовать систему внешних плагинов"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/1c3cb547125a4599da2abbdb1785e652d2ce612a",
+      "commit": {
+        "author": {
+          "date": "2026-12-13T20:53:31.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-13T20:53:31.000+03:00"
+        },
+        "message": "Добавить механизм подготовленного подтверждения действий"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/2ef86705dfd013aa0e62a85065e3a8d29e3a9150",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:41:06.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:41:06.000+03:00"
+        },
+        "message": "Добавить инструкцию по работе с CLI"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/d57b03560f3549a97f1c5e26cb5e2e884a16351b",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:24:41.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:24:41.000+03:00"
+        },
+        "message": "Добавить команды tools, tool, config, workspace и status"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/e863f83b98ef3424b5265215d6d57b768ee21160",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:11:15.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:11:15.000+03:00"
+        },
+        "message": "Возвращать ошибку, если действие инструмента не выполнено"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/e8810d6791a0d418a11f32c2b714e9426fcf4656",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:10:38.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:10:38.000+03:00"
+        },
+        "message": "Убрать заглушку чат-бэкенда"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/da19e9a8133f13e6fedf17b626c94339db814bae",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:09:56.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:09:56.000+03:00"
+        },
+        "message": "Интегрировать CLI с Application и добавить one-shot ask"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/5434a2aa4c7f5d55d45029b4257ecb98230040f3",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:05:26.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:05:26.000+03:00"
+        },
+        "message": "Merge feature/Integration (Agent, tools and plugins) into integration/application"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/51b88ed39538db06a5fd3c2198e5dadb39c64a84",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:04:15.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:04:15.000+03:00"
+        },
+        "message": "Merge feature/Application/Agent into integration/application"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/a2d90e0af8fd7256fc82b424b1e886bdf0fd157d",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T19:04:05.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T19:04:05.000+03:00"
+        },
+        "message": "Merge feature/cli into integration/application"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/127f8e2f924c6b647bbb0b8e54440f91a90e8d3f",
+      "commit": {
+        "author": {
+          "date": "2026-12-12T18:49:19.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-12T18:49:19.000+03:00"
+        },
+        "message": "Добавить глобальные опции CLI и укрепить интерактивный режим"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/ed00eeab30296930caba968412c46bc2c652ff87",
+      "commit": {
+        "author": {
+          "date": "2026-12-11T14:51:40.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-11T14:51:40.000+03:00"
+        },
+        "message": "Выполнять команды внутри текста и оформить сообщения чата"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/4de9417baff7d59afbde1da74e8329114aedb1e2",
+      "commit": {
+        "author": {
+          "date": "2026-12-11T13:42:17.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-11T13:42:17.000+03:00"
+        },
+        "message": "Обновить документацию по состоянию CLI"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
+    {
+      "html_url": "https://github.com/anya27007/anya-assistant/commit/2e0aa4cf149c9b7f3730623700fc78d759d195ca",
+      "commit": {
+        "author": {
+          "date": "2026-12-11T13:42:14.000+03:00"
+        },
+        "committer": {
+          "date": "2026-12-11T13:42:14.000+03:00"
+        },
+        "message": "Реализовать хост CLI, TUI-чат и тесты"
+      },
+      "repository": {
+        "full_name": "anya27007/anya-assistant"
+      }
+    },
     {
       "html_url": "https://github.com/solathuv/about-me-page/commit/99c6d198bc3217d408fc6dbf24acb5abb1477209",
       "commit": {
@@ -1538,66 +2108,6 @@
       }
     },
     {
-      "html_url": "https://github.com/solathuv/docs-vault/commit/e06af79aad10352e4b0474a716ad86671785c4d0",
-      "commit": {
-        "author": {
-          "date": "2026-05-16T15:32:14.000+03:00"
-        },
-        "committer": {
-          "date": "2026-05-16T15:32:14.000+03:00"
-        },
-        "message": "docs: правка картинки"
-      },
-      "repository": {
-        "full_name": "solathuv/docs-vault"
-      }
-    },
-    {
-      "html_url": "https://github.com/solathuv/docs-vault/commit/b798d22ca0bbb72b8c048eb8d2c2d11d2f4949e5",
-      "commit": {
-        "author": {
-          "date": "2026-05-16T15:28:41.000+03:00"
-        },
-        "committer": {
-          "date": "2026-05-16T15:28:41.000+03:00"
-        },
-        "message": "docs: Обновление Readme.md"
-      },
-      "repository": {
-        "full_name": "solathuv/docs-vault"
-      }
-    },
-    {
-      "html_url": "https://github.com/solathuv/docs-vault/commit/7d222f851e72d98a7df9c2037b6387c4d5164e3f",
-      "commit": {
-        "author": {
-          "date": "2026-05-16T15:24:41.000+03:00"
-        },
-        "committer": {
-          "date": "2026-05-16T15:24:41.000+03:00"
-        },
-        "message": "docs: добавлена картинка в ресурсы"
-      },
-      "repository": {
-        "full_name": "solathuv/docs-vault"
-      }
-    },
-    {
-      "html_url": "https://github.com/solathuv/docs-vault/commit/66f97c543943bbf904b364c88764664ab2ce6238",
-      "commit": {
-        "author": {
-          "date": "2026-05-16T15:05:36.000+03:00"
-        },
-        "committer": {
-          "date": "2026-05-16T15:05:36.000+03:00"
-        },
-        "message": "init"
-      },
-      "repository": {
-        "full_name": "solathuv/docs-vault"
-      }
-    },
-    {
       "html_url": "https://github.com/solathuv/announcement-bot/commit/0257553458d863f50c939493d29133def236641f",
       "commit": {
         "author": {
@@ -1776,51 +2286,6 @@
       "repository": {
         "full_name": "solathuv/STEditor"
       }
-    },
-    {
-      "html_url": "https://github.com/solathuv/STEditor/commit/7f6456f4147e1984658199712f2566d307b76f27",
-      "commit": {
-        "author": {
-          "date": "2026-03-31T14:06:11.000+03:00"
-        },
-        "committer": {
-          "date": "2026-03-31T14:06:11.000+03:00"
-        },
-        "message": "Update Readme"
-      },
-      "repository": {
-        "full_name": "solathuv/STEditor"
-      }
-    },
-    {
-      "html_url": "https://github.com/solathuv/STEditor/commit/9ee279dd4c0605d8551dbc847957fdf64b660ff6",
-      "commit": {
-        "author": {
-          "date": "2026-03-31T13:27:48.000+03:00"
-        },
-        "committer": {
-          "date": "2026-03-31T13:27:48.000+03:00"
-        },
-        "message": "Добавлен новый функционал; Выпилено не нужное или плохо работающее;"
-      },
-      "repository": {
-        "full_name": "solathuv/STEditor"
-      }
-    },
-    {
-      "html_url": "https://github.com/solathuv/STEditor/commit/5cb0a62c279a16c96822f8e8b6b1f1f218554df7",
-      "commit": {
-        "author": {
-          "date": "2026-03-06T15:21:43.000+03:00"
-        },
-        "committer": {
-          "date": "2026-03-06T15:21:43.000+03:00"
-        },
-        "message": "Initial commit"
-      },
-      "repository": {
-        "full_name": "solathuv/STEditor"
-      }
     }
   ],
   "externalRepos": [
@@ -1893,13 +2358,13 @@
       "deployments_url": "https://api.github.com/repos/anya27007/anya-assistant/deployments",
       "created_at": "2026-12-01T05:38:32Z",
       "updated_at": "2026-12-01T19:13:28Z",
-      "pushed_at": "2026-12-21T07:08:24Z",
+      "pushed_at": "2026-12-23T12:58:49Z",
       "git_url": "git://github.com/anya27007/anya-assistant.git",
       "ssh_url": "git@github.com:anya27007/anya-assistant.git",
       "clone_url": "https://github.com/anya27007/anya-assistant.git",
       "svn_url": "https://github.com/anya27007/anya-assistant",
       "homepage": null,
-      "size": 1613,
+      "size": 1216,
       "stargazers_count": 1,
       "watchers_count": 1,
       "language": "C#",
