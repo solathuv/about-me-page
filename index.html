@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Личный сайт и портфолио Solath">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://solathuv.github.io/about-me-page/">
+<meta property="og:title" content="Solath, C#/.NET-разработчик">
+<meta property="og:description" content="Разрабатываю приложения/сервисы на C#/.NET">
+<meta property="og:image" content="https://solathuv.github.io/about-me-page/assets/telegram-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Solath — портфолио Станислава Волкова, разработчика на C# и .NET">
+<title>Solath page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Unbounded:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="page-loader" role="status" aria-label="Загрузка страницы">
+  <span aria-hidden="true">SL</span>
+</div>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Solath — наверх">
+      <div class="brand-mark" aria-hidden="true">
+        SL
+      </div>
+      <span class="brand-name">Solath</span>
+    </a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#about">О разработчике</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-meta">
+        <span class="eyebrow">Личный сайт разработчика</span>
+        <span class="hero-meta-right" id="hero-author">Станислав Волков&nbsp; / &nbsp;Портфолио</span>
+      </div>
+      <div class="hero-title-row">
+        <h1 id="hero-title">Solath</h1>
+        <div class="hero-stamp" aria-hidden="true"><span>S—01</span></div>
+      </div>
+      <div class="hero-intro">
+        <div class="hero-copy">
+          <strong data-sheet-key="heroGreeting">Привет. Я Станислав Волков, разработчик.</strong>
+          <p class="placeholder" data-sheet-key="heroDescription"></p>
+        </div>
+        <div class="hero-side">
+          <p class="hero-side-note" data-sheet-key="heroSideNote"></p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Смотреть проекты <span class="btn-arrow" aria-hidden="true">↘</span></a>
+            <a class="btn" href="#contacts">Связаться <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>01 / Профиль разработчика</span>
+        <span>Прокрутите, чтобы изучить работу и проекты&nbsp; ↓</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark-grid" id="about" aria-labelledby="about-title">
+    <span class="corner-mark" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker"><b>01</b><span>/ Профиль</span></div>
+          <h2 id="about-title">О разработчике</h2>
+        </div>
+        <p class="section-lead" data-sheet-key="aboutLead"></p>
+      </div>
+
+      <div class="about-layout reveal">
+        <div class="about-main">
+          <article class="content-panel">
+            <div class="panel-top"><h3>Профиль</h3><span class="panel-code">Bio / 001</span></div>
+            <p class="about-description" data-sheet-key="aboutBio"></p>
+            <p class="about-description placeholder-prompt" data-sheet-key="aboutExtra"></p>
+          </article>
+          <div class="focus-grid" id="focus-grid">
+            <article class="focus-item">
+              <small>01 / Направление</small>
+              <h3>Чем занимаюсь</h3>
+              <p></p>
+            </article>
+            <article class="focus-item">
+              <small>02 / Подход</small>
+              <h3>Как работаю</h3>
+              <p></p>
+            </article>
+            <article class="focus-item">
+              <small>03 / Интересы</small>
+              <h3>Что изучаю</h3>
+              <p></p>
+            </article>
+            <article class="focus-item">
+              <small>04 / Цели</small>
+              <h3>К чему иду</h3>
+              <p></p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="content-panel" aria-label="Информация о разработчике">
+          <div class="panel-top"><h3>Информация</h3><span class="panel-code">Data / 002</span></div>
+          <dl class="profile-spec" id="profile-spec">
+            <div class="spec-row"><dt>Основной стек</dt><dd></dd></div>
+            <div class="spec-row"><dt>Инструменты</dt><dd></dd></div>
+            <div class="spec-row"><dt>Специализация</dt><dd></dd></div>
+            <div class="spec-row"><dt>Опыт</dt><dd></dd></div>
+            <div class="spec-row"><dt>Локация</dt><dd></dd></div>
+            <div class="spec-row"><dt>Формат</dt><dd></dd></div>
+            <div class="spec-row"><dt>Статус</dt><dd></dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="github-panel reveal">
+        <div class="github-head">
+          <h3>GitHub / Статистика профиля</h3>
+          <span class="github-state" id="status" aria-live="polite">Укажите GitHub-ник в CONFIG</span>
+        </div>
+        <div class="stats-grid">
+          <div class="stat"><span class="stat-number" id="repos">—</span><span class="stat-label">Репозитории</span></div>
+          <div class="stat"><span class="stat-number" id="stars">—</span><span class="stat-label">Звёзды</span></div>
+          <div class="stat"><span class="stat-number" id="followers">—</span><span class="stat-label">Подписчики</span></div>
+          <div class="stat"><span class="stat-number" id="events">—</span><span class="stat-label">События · 30 дней</span></div>
+        </div>
+        <div class="github-detail">
+          <div class="github-block">
+            <h4>Активность</h4>
+            <div class="activity-bars" id="bars" role="img" aria-label="Публичные события GitHub за последние 30 дней"></div>
+            <div class="activity-legend"><span>30 дней назад</span><span>Сегодня</span></div>
+          </div>
+          <div class="github-block">
+            <h4>Языки репозиториев</h4>
+            <div class="language-list" id="langs"><p class="mono muted">—</p></div>
+          </div>
+        </div>
+        <div class="commit-panel">
+          <div class="commit-panel-head">
+            <h4>Последние коммиты</h4>
+            <span id="commit-status" aria-live="polite">Ожидание GitHub Activity</span>
+          </div>
+          <div class="commit-list" id="commits" aria-live="polite">
+            <p class="commit-empty">Коммиты появятся здесь после загрузки публичной активности профиля.</p>
+          </div>
+        </div>
+      </div>
+      <div class="section-end">Коммиты определяются по PushEvent из публичной активности GitHub</div>
+    </div>
+  </section>
+
+  <section class="section alt" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker"><b>02</b><span>/ Избранное</span></div>
+          <h2 id="projects-title">Проекты</h2>
+        </div>
+        <p class="section-lead" data-sheet-key="projectsLead"></p>
+      </div>
+      <div class="projects-note reveal"><span data-sheet-key="projectsNote">Проекты / Работы / Эксперименты</span></div>
+      <div class="projects-grid reveal" id="cards" aria-live="polite"></div>
+      <div class="project-footer reveal">
+        <div>
+          <b data-sheet-key="projectFooterTitle">О проектах</b>
+          <p data-sheet-key="projectFooterText"></p>
+        </div>
+        <div>
+          <b data-sheet-key="projectAdditionalTitle">Дополнительная информация</b>
+          <p data-sheet-key="projectAdditionalText"></p>
+        </div>
+      </div>
+      <div class="section-end">Каждая карточка — отдельная работа и её контекст</div>
+    </div>
+  </section>
+
+  <section class="section dark-grid" id="contacts" aria-labelledby="contacts-title">
+    <span class="corner-mark" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-kicker"><b>03</b><span>/ Обратная связь</span></div>
+          <h2 id="contacts-title">Контакты</h2>
+        </div>
+        <p class="section-lead" data-sheet-key="contactsLead"></p>
+      </div>
+      <div class="contact-layout reveal">
+        <div class="contact-copy">
+          <p data-sheet-key="contactsIntro"></p>
+          <div class="contact-availability">
+            <b data-sheet-key="contactsAvailabilityTitle">Формат сотрудничества</b>
+            <p data-sheet-key="contactsAvailabilityText"></p>
+          </div>
+        </div>
+        <div class="contact-list" id="links" aria-label="Способы связи"></div>
+      </div>
+      <div class="section-end">Доступен с 8:00 до 21:00 по МСК</div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <span class="footer-brand">Solath<span class="muted"> / </span></span>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#top">Наверх ↑</a>
+        <a href="#about">О разработчике</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span id="copyright">© 2026 Solath — Станислав Волков</span>
+      <span>Личный сайт / Портфолио</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Papa Parse: CSV parser for the public Google Sheets configuration. -->
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.7.2/papaparse.min.js" crossorigin="anonymous"></script>
+<script src="js/config.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
